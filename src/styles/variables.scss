@@ -1,0 +1,36 @@
+// Color Variables
+:root {
+    // Primary colors
+    --color-primary: #3245ff;
+    --color-primary-gradient: linear-gradient(83.21deg, #3245ff 0%, #bc52ee 100%);
+
+    // Accent colors
+    --color-accent-red: #d83333;
+    --color-accent-purple: #f041ff;
+    --color-accent-pink: #f3cddd;
+    --color-accent-light-pink: #f5cee7;
+
+    // Text colors
+    --color-text-primary: #111827;
+    --color-text-secondary: #4b5563;
+    --color-text-tertiary: #6b7280;
+    --color-text-light: rgb(78, 80, 86);
+
+    // Background colors
+    --color-bg-white: #ffffff;
+    --color-bg-white-transparent: rgba(255, 255, 255, 0.55);
+    --color-bg-overlay: rgba(255, 255, 255, 1);
+
+    // UI colors
+    --color-border: #e5e7eb;
+    --color-shadow: rgba(0, 0, 0, 0.1);
+    --color-shadow-dark: rgba(0, 0, 0, 0.3);
+
+    // Interactive states
+    --color-hover-text: rgb(230, 230, 230);
+
+    // Gradients
+    --gradient-text: linear-gradient(14deg, #d83333 0%, #f041ff 100%);
+    --gradient-code-bg: linear-gradient(66.77deg, #f3cddd 0%, #f5cee7 100%);
+    --gradient-code-border: linear-gradient(155deg, #d83333 0%, #f041ff 18%, #f5cee7 45%);
+}
